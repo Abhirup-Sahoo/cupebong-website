@@ -1,0 +1,8 @@
+{
+  "name": "Cup eBong Cafe — Hindustan Park, Kolkata",
+  "description": "Independent editorial website concept for Cup eBong Cafe in Hindustan Park, Kolkata. Coffee, tea, comforting food, Bengali adda, and paw-friendly hospitality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
